@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptsnitch"
+version = "1.0.0"
+description = "Local scanner that flags prompt-injection, credential asks, and exfiltration instructions in text."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "PromptSnitch contributors" }]
+keywords = ["prompt-injection", "ai-safety", "security", "cli", "llm"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+promptsnitch = "promptsnitch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
